@@ -1,0 +1,17 @@
+{
+  "id": "dsh-plugin-lab1",
+  "version": "0.1.0",
+  "main": "./lib/index.js",
+  "description": "Lab1 Phase 2 Part 3 scaffold for a DeepSeek Harness plugin. Team should replace the placeholder tool/skill with a real enhancement.",
+  "engines": {
+    "dsh": ">=0.0.1"
+  },
+  "contributes": {
+    "tools": [
+      "lab1_echo_status"
+    ],
+    "skills": [
+      "lab1-plugin-brief"
+    ]
+  }
+}
