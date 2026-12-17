@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-lab1",
-  "version": "0.1.0",
-  "description": "Lab1 Phase 2 Part 3: a DeepSeek Harness (dsh) plugin scaffold. Replace the placeholder capability with the team's chosen enhancement before publishing.",
+  "version": "0.2.0",
+  "description": "Lab1 Phase 2 Part 6: dsh-lab-gate — tools for multi-repo lab joint acceptance (tags, PRs, deliverable paths).",
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
@@ -27,9 +27,11 @@
   "dshx": {
     "contributes": {
       "tools": [
-        "lab1_echo_status"
+        "lab_repo_snapshot",
+        "lab_acceptance_checklist"
       ],
       "skills": [
+        "lab-acceptance",
         "lab1-plugin-brief"
       ]
     }

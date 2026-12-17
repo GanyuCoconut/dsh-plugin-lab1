@@ -1,12 +1,15 @@
 ---
 name: lab1-plugin-brief
-description: Explain what this Lab1 dsh plugin currently provides and what the team still needs to replace.
+description: Explain what dsh-plugin-lab1 (dsh-lab-gate) provides for Lab1 Phase 2.
 ---
 
-# Lab1 dsh 插件说明（占位技能）
+# dsh-plugin-lab1 说明
 
-这个技能只服务于课程脚手架，提醒协作者：
+本插件面向「多仓库课程作业联合验收」场景。
 
-1. 当前仓库已按 deepseek harness（dsh）常见插件约定搭好包结构。
-2. `lab1_echo_status` 只是占位工具，用来验证插件能被装上。
-3. 提交前，请结合自己使用智能体的经验，把占位能力换成真正能增强 dsh 的功能，并更新 `package.json` / `dsh.plugin.json` 里的贡献清单。
+它提供两个工具：
+
+1. `lab_repo_snapshot`：查看某个公开 GitHub 仓库的标签与最近 PR。
+2. `lab_acceptance_checklist`：按 Lab1 Phase 2 的三仓结构，检查关键路径是否存在、CLI 是否有 `p2`、是否还有未合并 PR。
+
+配套技能 `lab-acceptance` 描述推荐的验收提问流程。

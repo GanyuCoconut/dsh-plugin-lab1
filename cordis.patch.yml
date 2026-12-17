@@ -1,4 +1,5 @@
 - insert:
-    - id: lab1
+    - id: lab-gate
       name: dsh-plugin-lab1
-      config: {}
+      config:
+        defaultOwner: GanyuCoconut

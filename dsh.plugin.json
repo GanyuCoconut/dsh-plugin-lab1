@@ -1,16 +1,18 @@
 {
   "id": "dsh-plugin-lab1",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "main": "./lib/index.js",
-  "description": "Lab1 Phase 2 Part 3 scaffold for a DeepSeek Harness plugin. Team should replace the placeholder tool/skill with a real enhancement.",
+  "description": "dsh-lab-gate: joint acceptance helpers for Lab1 Phase 2 multi-repo submissions.",
   "engines": {
     "dsh": ">=0.0.1"
   },
   "contributes": {
     "tools": [
-      "lab1_echo_status"
+      "lab_repo_snapshot",
+      "lab_acceptance_checklist"
     ],
     "skills": [
+      "lab-acceptance",
       "lab1-plugin-brief"
     ]
   }
